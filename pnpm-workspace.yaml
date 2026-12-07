@@ -3,6 +3,7 @@ allowBuilds:
   esbuild: true
   lefthook: true
   sharp: true
+  vue-demi: set this to true or false
 
 minimumReleaseAge: 1440
 

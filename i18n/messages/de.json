@@ -21,8 +21,8 @@
 	},
 	"DefaultLayout": {
 		"meta": {
-			"description": "ACDH App",
-			"title": "ACDH App",
+			"description": "Zulu-Wörterbuch",
+			"title": "Zulu-Wörterbuch",
 			"twitter": "{'@acdh_oeaw'}"
 		},
 		"skip-to-main-content": "Zum Hauptinhalt springen"
@@ -44,10 +44,12 @@
 		"title": "Impressum"
 	},
 	"IndexPage": {
+		"description": "Durchsuchen Sie das Zulu–Englisch-Wörterbuch nach Lemma, Wortart, Übersetzung oder Beispiel.",
+		"error": "Das Wörterbuch konnte nicht geladen werden. Bitte stellen Sie sicher, dass die Wörterbuch-API läuft.",
 		"meta": {
-			"title": "Startseite"
+			"title": "Zulu-Wörterbuch"
 		},
-		"title": "Startseite"
+		"title": "Zulu-Wörterbuch"
 	},
 	"LocaleSwitcher": {
 		"current-locale": "Aktuelle Sprache: {locale}",

@@ -114,6 +114,11 @@
 	--font-mono: var(--_font-mono, ui-monospace), monospace;
 }
 
+@theme {
+	--color-on-primary: var(--color-white);
+	--color-primary: rgb(249 213 128);
+}
+
 @utility container {
 	@apply mx-auto w-full max-w-7xl px-8;
 }

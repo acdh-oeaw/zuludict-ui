@@ -64,7 +64,7 @@ export default defineNuxtConfig({
 		strategy: "prefix",
 	},
 	imports: {
-		dirs: ["@/config/"],
+		dirs: ["@/config/", "@/lib/"],
 	},
 	modules: [
 		oxlintGlobals,
@@ -91,6 +91,7 @@ export default defineNuxtConfig({
 	},
 	runtimeConfig: {
 		public: {
+			apiBaseUrl: process.env.NUXT_PUBLIC_API_BASE_URL ?? "",
 			app: {
 				baseUrl: process.env.NUXT_PUBLIC_APP_BASE_URL,
 				bots: process.env.NUXT_PUBLIC_APP_BOTS,

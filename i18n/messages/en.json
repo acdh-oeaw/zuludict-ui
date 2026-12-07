@@ -21,8 +21,8 @@
 	},
 	"DefaultLayout": {
 		"meta": {
-			"description": "ACDH App",
-			"title": "ACDH App",
+			"description": "Zulu Dictionary",
+			"title": "Zulu Dictionary",
 			"twitter": "{'@acdh_oeaw'}"
 		},
 		"skip-to-main-content": "Skip to main content"
@@ -44,10 +44,12 @@
 		"title": "Imprint"
 	},
 	"IndexPage": {
+		"description": "Search the Zulu–English dictionary by lemma, part of speech, translation, or example.",
+		"error": "The dictionary could not be loaded. Please make sure the dictionary API is running.",
 		"meta": {
-			"title": "Home"
+			"title": "Zulu Dictionary"
 		},
-		"title": "Home"
+		"title": "Zulu Dictionary"
 	},
 	"LocaleSwitcher": {
 		"current-locale": "Current language: {locale}",
