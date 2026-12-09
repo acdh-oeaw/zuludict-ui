@@ -1,6 +1,6 @@
 # app template
 
-template repository for nuxt apps.
+New frontend for the isiZulu-Dictionary (https://zuludict.acdh.oeaw.ac.at/zuludict/) on basis of VICAV-Dicts-nuxt-template.
 
 ## development
 
